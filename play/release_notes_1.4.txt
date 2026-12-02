@@ -1,0 +1,3 @@
+<en-US>
+Driving mode now shows the distance to the next exit, service area or fuel station next to “You are here”, counting down as you drive. Minor improvements.
+</en-US>
